@@ -1,0 +1,6 @@
+{
+  "name": "Aprovado Fiscal - Conta 2",
+  "description": "Plataforma de alta performance para Concursos Fiscais (Auditor e Analista) com suporte a múltiplas contas/focos de estudo, banco de questões, simulados, flashcards, edital verticalizado e assistente IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
